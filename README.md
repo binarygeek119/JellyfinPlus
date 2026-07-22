@@ -1,6 +1,6 @@
-# Jellyfin+ (FinTV-ready)
+# Jellyfin+ (FinTV- and CommercialBrainz-ready)
 
-Custom Docker image extending official [`jellyfin/jellyfin:unstable`](https://hub.docker.com/r/jellyfin/jellyfin/tags) with tools required by the [FinTV](https://github.com/binarygeek119/FinTV) Jellyfin plugin.
+Custom Docker image extending official [`jellyfin/jellyfin:unstable`](https://hub.docker.com/r/jellyfin/jellyfin/tags) with tools required by the [FinTV](https://github.com/binarygeek119/FinTV) and [CommercialBrainz](https://github.com/binarygeek119/CommercialBrainz) Jellyfin plugins, including bundled **yt-dlp** for CommercialBrainz YouTube commercial streaming.
 
 Repository: [github.com/binarygeek119/jellyfinplus](https://github.com/binarygeek119/jellyfinplus)
 
