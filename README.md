@@ -1,8 +1,8 @@
 # Jellyfin+ (FinTV-ready, CommercialBrainz-ready)
 
-Custom Docker image extending official [`jellyfin/jellyfin:unstable`](https://hub.docker.com/r/jellyfin/jellyfin/tags) with tools required by the [FinTV](https://github.com/binarygeek119/FinTV) and [CommercialBrainz](https://github.com/binarygeek119/CommercialBrainz) Jellyfin plugins, including bundled **yt-dlp** for CommercialBrainz YouTube commercial streaming.
+Custom Docker image extending official [`jellyfin/jellyfin:unstable`](https://hub.docker.com/r/jellyfin/jellyfin/tags) with tools required by the [FinTV](https://github.com/FinTVProject/FinTV) and [CommercialBrainz](https://github.com/binarygeek119/CommercialBrainz) Jellyfin plugins, including bundled **yt-dlp** for CommercialBrainz YouTube commercial streaming.
 
-Repository: [github.com/binarygeek119/jellyfinplus](https://github.com/binarygeek119/jellyfinplus)
+Repository: [github.com/FinTVProject/JellyfinPlus](https://github.com/FinTVProject/JellyfinPlus)
 
 - **CommercialBrainz-ready** — includes `yt-dlp` for YouTube commercial streaming
 - **Docker CLI 29.6.2** (static binary from download.docker.com, matches Docker Engine 29.x API 1.54)
@@ -15,7 +15,7 @@ Weather channel capture uses a separate **`fintv-playwright-chromium`** containe
 ## Pull
 
 ```bash
-docker pull ghcr.io/binarygeek119/jellyfinplus:unstable
+docker pull ghcr.io/fintvproject/jellyfinplus:unstable
 ```
 
 Tags:
@@ -48,7 +48,7 @@ Use that value in `group_add` in compose.
 | CommercialBrainz YouTube ads | Uses `yt-dlp` from `/usr/local/bin/yt-dlp` in this image |
 | Audio fingerprinting | Uses `fpcalc` from `/usr/bin/fpcalc` (`libchromaprint-tools`) |
 | Weather tab Docker buttons | Uses in-container `docker` CLI against the mounted host socket |
-| FinTV plugin install | Install from the [FinTV catalog](https://github.com/binarygeek119/FinTV) as usual; not bundled in this image |
+| FinTV plugin install | Install from the [FinTV catalog](https://github.com/FinTVProject/FinTV) as usual; not bundled in this image |
 
 Stock Jellyfin images without this layer still need the bundled `scripts/install-docker-cli-jellyfin.sh` from the FinTV plugin zip and the Playwright sidecar container.
 
@@ -81,6 +81,6 @@ Or enable Watchtower in the example compose file for hands-off pulls.
 
 ## Related projects
 
-- [FinTV plugin](https://github.com/binarygeek119/FinTV) — simulated live TV channels for Jellyfin
+- [FinTV plugin](https://github.com/FinTVProject/FinTV) — simulated live TV channels for Jellyfin
 - [WeatherStar 4000+ (ws4kp)](https://github.com/netbymatt/ws4kp) — self-hosted weather channel page
 - [CommercialBrainz](https://github.com/binarygeek119/CommercialBrainz) — commercial break library

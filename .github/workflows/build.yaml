@@ -19,7 +19,7 @@ permissions:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: binarygeek119/jellyfinplus
+  IMAGE_NAME: fintvproject/jellyfinplus
 
 jobs:
   build:
