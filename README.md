@@ -1,6 +1,6 @@
 # Jellyfin+ (FinTV-ready, CommercialBrainz-ready)
 
-Custom Docker image extending official [`jellyfin/jellyfin:unstable`](https://hub.docker.com/r/jellyfin/jellyfin/tags) with tools required by the [FinTV](https://github.com/FinTVProject/FinTV) and [CommercialBrainz](https://github.com/binarygeek119/CommercialBrainz) Jellyfin plugins, including bundled **yt-dlp** for CommercialBrainz YouTube commercial streaming.
+Custom Docker image extending official [`jellyfin/jellyfin:unstable`](https://hub.docker.com/r/jellyfin/jellyfin/tags) with tools required by the [FinTV](https://github.com/FinTVProject/FinTV) and [CommercialBrainz](https://github.com/commercialbrainz/CommercialBrainz) Jellyfin plugins, including bundled **yt-dlp** for CommercialBrainz YouTube commercial streaming.
 
 Repository: [github.com/FinTVProject/JellyfinPlus](https://github.com/FinTVProject/JellyfinPlus)
 
@@ -83,4 +83,4 @@ Or enable Watchtower in the example compose file for hands-off pulls.
 
 - [FinTV plugin](https://github.com/FinTVProject/FinTV) — simulated live TV channels for Jellyfin
 - [WeatherStar 4000+ (ws4kp)](https://github.com/netbymatt/ws4kp) — self-hosted weather channel page
-- [CommercialBrainz](https://github.com/binarygeek119/CommercialBrainz) — commercial break library
+- [CommercialBrainz](https://github.com/commercialbrainz/CommercialBrainz) — commercial break library

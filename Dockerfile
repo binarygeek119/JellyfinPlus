@@ -66,4 +66,4 @@ ENV PLAYWRIGHT_DRIVER_SEARCH_PATH=/opt/fintv/playwright-driver
 LABEL org.opencontainers.image.title="Jellyfin+ (FinTV-ready)" \
       org.opencontainers.image.description="Official jellyfin/jellyfin:unstable with Docker CLI, yt-dlp, fpcalc, and Playwright .NET driver for FinTV" \
       org.opencontainers.image.source="https://github.com/FinTVProject/JellyfinPlus" \
-      org.opencontainers.image.vendor="binarygeek119"
+      org.opencontainers.image.vendor="FinTVProject"
